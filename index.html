@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reportes Ciudadanos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="menu">
+        <div class="logo">
+            <img src="imagenes/primero.png" alt="Logo del proyecto" class="img-small">
+            <h2>Sistema de Reportes Ciudadanos</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#funciones">Funciones</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="container">
+        <h1>Bienvenido al Sistema de Reportes Ciudadanos</h1>
+        <p>Un sistema creado para apoyar al Departamento de Protección Civil del Municipio de Chiapas, facilitando el registro y atención de incidentes ciudadanos.</p>
+    </section>
+
+    <!-- Funciones -->
+    <section id="funciones" class="container white-box">
+        <h2>¿Qué puedes hacer en este sistema?</h2>
+        <ul>
+            <li>Registrar incidentes en tu colonia.</li>
+            <li>Enviar fotografías del evento.</li>
+            <li>Dar seguimiento al estatus del reporte.</li>
+            <li>Recibir notificaciones de Protección Civil.</li>
+        </ul>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="container">
+        <h2>Galería</h2>
+
+        <div class="galeria-grid">
+            <img src="imagenes/segundo.png" alt="Reporte ciudadano" class="img-small">
+            <img src="imagenes/primero.png" alt="Logo del sistema" class="img-small">
+            <img src="imagenes/tercero.png" alt="Protección Civil trabajando" class="img-small">
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="container white-box">
+        <h2>Contacto</h2>
+        <p>Departamento de Protección Civil del Municipio de Chiapas</p>
+
+        <form>
+            <label>Tu nombre:</label>
+            <input type="text" required>
+
+            <label>Tu mensaje:</label>
+            <textarea required></textarea>
+
+            <button>Enviar</button>
+        </form>
+    </section>
+
+    <!-- Reporte ciudadano -->
+    <section id="reportes" class="container">
+        <h2>Reporte Ciudadano</h2>
+
+        <img src="imagenes/segundo.png" alt="Imagen de reporte ciudadano" class="img-small">
+
+        <form class="formulario">
+            <label>Nombre:</label>
+            <input type="text" placeholder="Tu nombre">
+
+            <label>Tipo de incidente:</label>
+            <select>
+                <option>Incendio</option>
+                <option>Accidente</option>
+                <option>Riesgo eléctrico</option>
+                <option>Inundación</option>
+                <option>Otro</option>
+            </select>
+
+            <label>Descripción:</label>
+            <textarea placeholder="Describe el incidente"></textarea>
+
+            <label>Subir imagen:</label>
+            <input type="file">
+
+            <button type="submit">Enviar Reporte</button>
+        </form>
+    </section>
+
+    <!-- Login -->
+    <section id="login" class="container">
+        <h2>Acceso a Usuarios</h2>
+
+        <img src="imagenes/primero.png" alt="Icono de usuario" class="img-small">
+
+        <form class="formulario">
+            <label>Correo:</label>
+            <input type="email" placeholder="correo@example.com">
+
+            <label>Contraseña:</label>
+            <input type="password" placeholder="••••••••">
+
+            <button type="submit">Ingresar</button>
+        </form>
+    </section>
+
+</body>
+</html>
